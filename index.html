@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CSUN Map Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="left-panel">
+        <h2>Map Quiz. Please double click on the map the location of:</h2>
+
+        <div id="status" class="question">Loading...</div>
+        <div id="feedback" class="question"></div>
+        <div id="score">Score: 0 / 5</div>
+        <button id="nextBtn" disabled>Next -> </button>
+        <button id="restartBtn" style="display:none;">Restart</button>
+    </div>
+
+    <!-- Map container -->
+    <div id="map"></div>
+
+</div>
+
+<!--Google Maps API -->
+<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCLaV6Z2yJMW0KJdXhm4O7Ai_QPECH5j9U&libraries=geometry&callback=initMap" async defer></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
